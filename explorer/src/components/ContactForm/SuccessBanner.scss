@@ -1,0 +1,27 @@
+.success-banner {
+  background-color: var(--primary-color);
+  width: 50%;
+  border: 0.0625rem solid #c8e6c9;
+  margin: 4rem auto;
+  padding: 2.5rem;
+}
+
+.success-message {
+  font-size: 1.3rem;
+  color: var(--text-white);
+  line-height: 1.5;
+}
+
+span {
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: var(--text-white);
+}
+
+@media(max-width:710px) {
+  .success-banner {
+    width: 80%;
+    padding: 1rem;
+    margin: 2rem;
+  }
+}
