@@ -1,0 +1,49 @@
+.premium-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 2.4rem 14.25rem;
+}
+
+.premium-page__hero {
+  position: relative;
+  width: 100%;
+  height: 49.375rem;
+}
+
+.premium-page__hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.premium-page__hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, #e9e7e7, #959494, #000000);
+  opacity: .5;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 3.4rem;
+}
+
+.premium-page__hero-content {
+  text-align: center;
+}
+
+.premium-page__hero-title {
+  font-size: 5rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.7rem;
+  letter-spacing: 0.06rem;
+}
+
+.premium-page__hero-subtitle {
+  font-size: 5.2rem;
+  font-weight: 400;
+  color: #ffffff;
+  text-transform: uppercase;
+}

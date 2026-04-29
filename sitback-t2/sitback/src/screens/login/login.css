@@ -1,0 +1,127 @@
+.login-page {
+  display: flex;
+  align-items: center;
+  min-height: 100vh;
+  position: relative;
+  background: url('https://images.unsplash.com/photo-1618220179428-22790b461013?w=1600&h=900&fit=crop&q=80') no-repeat center/cover;
+}
+
+.login-page__card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: absolute;
+  right: 6.5rem;
+  background-color: #0f0f0fde;
+  padding: 3.9375rem 2.75rem;
+  width: 34.6875rem;
+  border-radius: 0.625rem;
+}
+
+.login-page__meta {
+  text-align: center;
+  margin-bottom: 3.6rem;
+}
+
+.login-page__meta-name {
+  font-size: 4.2rem;
+  font-weight: 500;
+  color: #ffffff;
+  text-transform: uppercase;
+}
+
+.login-page__meta-sub {
+  font-size: 3.2rem;
+  font-weight: 400;
+  color: #ffffff;
+  text-transform: uppercase;
+
+}
+
+.login-page__form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.7rem;
+}
+
+.login-page__field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.login-page__label {
+  font-size: 1.4rem;
+  color: #ffffff;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+}
+
+.login-page__input {
+  background-color: #ffffff0b;
+  border: 0.0625rem solid #ffffff;
+  color: #ffffff;
+  font-size: 1.7rem;
+  padding: 1rem 0.875rem;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.2s ease-in-out, background-color 0.2s ease-in-out;
+  width: 100%;
+}
+
+.login-page__input:focus {
+  border-color: #a9a4a48c;
+  background-color: #ffffff1f;
+}
+
+.login-page__error {
+  font-size: 0.75rem;
+  color: #ff6b6b;
+  text-align: center;
+  padding: 0.25rem 0;
+}
+
+.login-page__form-footer {
+  position: absolute;
+  bottom: -2rem;
+  right: 2.8125rem;
+}
+
+.login-page__submit-btn {
+  padding: 1.4375rem 2.5rem;
+  background-color: #ffffff;
+  color: #1a1a1a;
+  border: none;
+  font-size: 1.2rem;
+  font-weight: 500;
+  border-bottom-right-radius: 0.625rem;
+  letter-spacing: 0.14em;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: background-color 0.2s ease-in-out, opacity 0.2s ease-in-out;
+}
+
+.login-page__submit-btn:disabled {
+  cursor: not-allowed;
+}
+
+@media (max-width:768px) {
+  .login-page__card {
+    position: relative;
+    right: 0;
+    margin: 1rem auto;
+  }
+}
+
+@media (max-width:425px) {
+  .login-page__card {
+    width: 100vw;
+    right: 0;
+    padding: 1rem;
+  }
+
+  .login-page__meta-name,
+  .login-page__meta-sub {
+    font-size: 2rem;
+  }
+}
