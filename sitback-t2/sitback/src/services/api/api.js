@@ -1,4 +1,4 @@
-import productsData from '../../assets/products.json';
+import productsData from '../../db/products.json';
 import { API_BASE_URL} from '../../utils/constants';
 
 export const fetchProductsByCategory = async (categoryId) => {

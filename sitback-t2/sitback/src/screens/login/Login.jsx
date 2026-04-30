@@ -1,6 +1,6 @@
 import { useContext, useState, memo } from 'react';
 import { useNavigate } from 'react-router-dom';
-import users from '../../assets/users.json';
+import users from '../../db/users.json';
 import './login.css';
 import AuthContext from '../../containers/auth-context/AuthContext';
 
